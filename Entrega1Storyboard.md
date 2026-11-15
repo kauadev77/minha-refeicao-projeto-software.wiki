@@ -33,4 +33,4 @@ Assinante (celular), PlanoRefeicoes (quantidade, periodicidade, valor), Produto 
 
 Fronteira: TelaAssinatura. Controlador: AssinaturaController. Coleções: Catalogo. Persistência: ArquivoAssinaturas. Integrações simuladas: ProcessadorSMS e OperadoraCartao.
 
-[[Home]] | [[Entrega 4 - Implementacao]]
+[[Home]] | [Entrega 4](Entrega4Implementacao)
