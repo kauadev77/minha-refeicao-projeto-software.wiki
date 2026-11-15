@@ -1,16 +1,16 @@
 # Implementação do caso de uso
 
-Grupo cadastrado: Kauã de Jesus Soares (10254229) e Luiz Augusto de Sá Alves Ribeiro (10322522). Código e documentação preparados com auxílio de OpenAI Codex em 15/11/2026. A divisão real de trabalho e a apresentação dos integrantes precisam ser registradas pelo grupo; nenhuma contribuição individual é atribuída sem evidência.
+Grupo cadastrado: Kauã de Jesus Soares (10254229) e Luiz Augusto de Sá Alves Ribeiro (10322522). Código e documentação preparados com auxílio de OpenAI Codex em 15/11/2026. Luiz Augusto gravou a apresentação técnica usada na versão atual do vídeo. A apresentação de Kauã e o registro completo da divisão real de trabalho ainda precisam ser complementados pelo grupo.
 
 ## Entregáveis técnicos
 
 - [Código-fonte Java](https://github.com/kauadev77/minha-refeicao-projeto-software/tree/main/src).
 - [README com instruções](https://github.com/kauadev77/minha-refeicao-projeto-software/blob/main/README.md).
-- [Vídeo técnico automático](https://github.com/kauadev77/minha-refeicao-projeto-software/raw/refs/heads/main/demonstracao-tecnica.mp4).
+- [Vídeo técnico com apresentação de Luiz Augusto](https://github.com/kauadev77/minha-refeicao-projeto-software/raw/refs/heads/main/demonstracao-tecnica.mp4).
 - [Saída real da demonstração](https://github.com/kauadev77/minha-refeicao-projeto-software/blob/main/DEMONSTRACAO.txt).
 - [Diagramas de projeto e sequência](Entrega3Modelos).
 
-O vídeo usa narração sintética e saída real capturada do programa. Não é uma gravação dos integrantes. SMS e operadora são simuladores locais; nenhum SMS real ou pagamento real é efetuado.
+O vídeo atual usa seis gravações originais de voz de Luiz Augusto, fornecidas em 15/11/2026, sincronizadas com as cenas e com o volume equilibrado. A saída exibida foi capturada do programa. Não há voz sintética nesta versão. SMS e operadora são simuladores locais; nenhum SMS real ou pagamento real é efetuado.
 
 ## Compilar e executar
 
@@ -63,7 +63,7 @@ Um arquivo `dados/UUID.txt` por assinatura, no formato textual Properties. Ender
 - Escolher menos que a capacidade do plano mantém o preço fixo.
 - Simuladores não representam integrações produtivas de SMS/cartão.
 - A consulta lê registros após reinício; retomar pagamento após reiniciar não foi implementado.
-- A apresentação dos integrantes e a divisão real de trabalho seguem pendentes.
+- Apresentação técnica de Luiz Augusto incorporada. A apresentação de Kauã e o registro completo da divisão real de trabalho seguem pendentes.
 
 Verificação local: 31 verificações automatizadas e um fluxo interativo completo do terminal com recusa e nova tentativa.
 
