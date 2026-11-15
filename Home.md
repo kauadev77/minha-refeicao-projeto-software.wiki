@@ -15,6 +15,6 @@ Grupo cadastrado: Kauã de Jesus Soares (10254229) e Luiz Augusto de Sá Alves R
 
 ## Estado desta versão
 
-Material preparado com auxílio de OpenAI Codex em 15/11/2026. O sistema tem interface de terminal e simuladores locais de SMS e cartão, sem cobranças. O vídeo técnico automático usa narração sintética e saída real do programa; não é uma gravação dos integrantes. A divisão real do trabalho e a apresentação dos integrantes precisam ser registradas pelo grupo.
+Material preparado com auxílio de OpenAI Codex em 15/11/2026. O sistema tem interface de terminal e simuladores locais de SMS e cartão, sem cobranças. O vídeo atual usa gravação de voz de Luiz Augusto e saída real do programa. Sua participação nesta etapa é a apresentação técnica. A apresentação de Kauã e o registro completo da divisão real do trabalho ainda precisam ser complementados pelo grupo.
 
 As páginas organizam a versão atual e não alteram retroativamente os arquivos avaliados no Moodle.
